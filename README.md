@@ -3,7 +3,7 @@
 Express 后端，为待办清单前端提供 REST API。
 
 - 前端仓库：[git-demo](https://github.com/jty0420/git-demo)
-- 本仓库：[git-demo-api](https://github.com/jty0420/git-demo-api)
+- 本仓库：[demo-backend](https://github.com/jty0420/demo-backend)
 
 ## 接口
 
